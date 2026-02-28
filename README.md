@@ -95,7 +95,7 @@ SEPOLIA_RPC_URL=https://eth-sepolia.g.alchemy.com/v2/YOUR_API_KEY
 ## Installation & Setup
 
 ### 1. Clone the Repository
-git clone https://github.com/VARADASAMEALRAJU/erc20-faucet-dapp.git  
+git clone https://github.com/Mounika4406/erc20-faucet-dapp.git  
 cd erc20-faucet-dapp  
 
 ### 2. Install Dependencies
@@ -188,6 +188,6 @@ A demo video link is also included in the submission commit history.
 ---
 
 ## Author
-Sameal Raju Varada  
-GitHub: https://github.com/VARADASAMEALRAJU
+Mounika4406 
+GitHub: https://github.com/Mounika4406
 
